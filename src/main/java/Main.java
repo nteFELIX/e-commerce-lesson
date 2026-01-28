@@ -185,12 +185,13 @@ import java.util.Scanner;
             } else {
                 System.out.println("No products purchased.");
             }
-
+// about to print
             System.out.println("Remaining Inventory:");
             for (Product p : manager.getInventory()) {
                 System.out.println(p);
             }
         }
     }
+
 
 
